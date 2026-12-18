@@ -3,7 +3,7 @@ layout: post
 title: Hello HN Friends
 ---
 
-I'm among the many people on Hacker News finding myself strongly affected by XKCD's [Internet Friends](https://xkcd.com/3338/) work of art. I think it really amplified a feeling of nostalgia for that period of time that I've been thinking about for much of this year. The comments on Hacker News were really fascinating to read. I found myself scrolling through them for a solid hour just on the one thread.
+I'm among the many people on Hacker News finding myself strongly affected by XKCD's [Internet Friends](https://xkcd.com/3338/). Currently the top post is [meet.hn](https://meet.hn), which I think is because of how people are feeling after reading the comic. For me, it really amplified a feeling of nostalgia for that period of time that I've been thinking about for much of this year. The comments in the thread were really fascinating to read. I found myself scrolling through them for a solid hour just on the one thread.
 
 Some people shared amazing stories about the Old Internet being an escape from the tough circumstances that they were going through at the time. Others commented about the art of the actual comic (if you haven't viewed it, wtf are you even doing here, go [see it!](https://xkcd.com/3338/) It really is a true work of art). There were lots of comments proposing solutions to the problem that most resonated with the poster. And there were plenty of people upset with the state of AI generated content and its impact on the last remnants of the World Wide Web.
 
