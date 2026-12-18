@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Hello HN Friends
+title: Hello Hacker News Friends
 ---
 
 I'm among the many people on Hacker News finding myself strongly affected by XKCD's [Internet Friends](https://xkcd.com/3338/). Currently the top post is [meet.hn](https://meet.hn), which I think is because of how people are feeling after reading the comic. For me, it really amplified a feeling of nostalgia for that period of time that I've been thinking about for much of this year. The comments in the thread were really fascinating to read. I found myself scrolling through them for a solid hour just on the one thread.
@@ -17,12 +17,12 @@ The stories reminded me of [another comment by HN user `NaOH`](https://news.ycom
 
 `NaOH` recounts the minutiae of the lives of the employees at the store they visit, and argues that engaging with the strangers IRL around us instead of staying engrossed in our own manicured content is a choice.
 
-## HN still hits sometimes
+## Community
 
-In a way, reading these stories about different people's experiences with the Old Internet reminded me of what being on the Old Internet was like. It's not quite the same – the Old Internet was much more personal than Hacker News is. You'd greet people by their usernames, like it was their actual name (even if it was something like `inuyashafan89`). You'd see a user's avatar and know that you're responding to the same person, rather than only seeing the username in passing.
+Reading these stories about different people's experiences with the Old Internet reminded me of what being on the Old Internet was like. It's not quite the same – the Old Internet was much more personal than Hacker News is. You'd greet people by their usernames, like it was their actual name (even if it was something like `inuyashafan89`). You'd see a user's avatar and know that you're responding to the same person, rather than only seeing the username in passing.
 
 But on HN, there are still those moments where you'd read a comment on something security related that was pretty insightful and see that it's `tptacek` who commented. Or read a comment, click through the profile, and see that your old boss is a really prolific HN poster.
 
-All the stories had plenty of people either agreeing or disagreeing in a way that doesn't really reflect the algorithmic internet. It reminds me of the choice whether to engage with or ignore the strangers around you in `NaOH`'s comment.
+All the stories had plenty of replies engaging with each other in a way that doesn't really happen on the algorithmic internet. It reminds me of the choice whether to engage with or ignore the strangers around you in `NaOH`'s comment.
 
-HN might not be a perfect place, but it's still a special Old Internet corner where strangers post and have community in a way that is dwindling on the modern internet.
+HN might not be a perfect place, and is also changing with the times, but it's still a special. I'm grateful for still having this rare community of internet friends and strangers.
